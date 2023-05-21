@@ -1,5 +1,13 @@
 # Classificadores de base line com ajustes dos Hiperparametros
 
+## ENTRADAS
+
+Coordenadas x,y,z
+
+## LABELS
+
+Beams do Tx e Rx apresentados separadamente para os classificadores
+
 ## SUPPORT VECTOR CLASSIFIER - SVC
 
 Melhores parâmetros{ Kernel = rbf, taxa de aprendizado = 0.01, c = }
