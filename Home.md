@@ -20,8 +20,10 @@ Melhores parâmetros{ Nro de vizinhos = 158 }
 
 Melhores parâmetros {profundidade da arvore= 7, Quantidade de amostras min nas folhas finais = 150}
 
-![tunning_deep_of_tree](https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/85fa91ae-3aaf-4306-8b1c-f576f032c9be)
-![tunning_samples_for_leaf](https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/cbbebeb2-a348-4289-8faa-5328a58550eb)
+![tunning_deep_of_tree](https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/33293e50-9e5b-4eb8-b25a-3d15720c6ca2)
+![tunning_samples_for_leaf](https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/0a12ff84-f0a7-4214-8703-f94b71e0b650)
+
+
 
 ## RANDOM FOREST
 
