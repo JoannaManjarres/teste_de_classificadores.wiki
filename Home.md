@@ -15,15 +15,15 @@ Melhores parâmetros{ Kernel = rbf, taxa de aprendizado = 0.01, c = }
 
 Melhores parâmetros{ Nro de vizinhos = 158 }
 
-![tunning_k_neighbors](https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/410fc20c-995a-4e62-84a4-a7e998cddcea)
+<img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/410fc20c-995a-4e62-84a4-a7e998cddcea" width="380" height="300">
 
 
 ## DECISION TREE 
 
 Melhores parâmetros {profundidade da arvore = 7, Quantidade de amostras min nas folhas finais = 150}
 
-![tunning_deep_of_tree](https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/33293e50-9e5b-4eb8-b25a-3d15720c6ca2)
-![tunning_samples_for_leaf](https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/0a12ff84-f0a7-4214-8703-f94b71e0b650)
+<img src="(https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/33293e50-9e5b-4eb8-b25a-3d15720c6ca2" width="380" height="300">
+<img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/0a12ff84-f0a7-4214-8703-f94b71e0b650" width="380" height="300">
 
 
 
@@ -31,5 +31,5 @@ Melhores parâmetros {profundidade da arvore = 7, Quantidade de amostras min nas
 
 Melhores parâmetros {Nro de arvores = 5, Quantidade de amostras min nas folhas finais: 50}
 
-![tunning_number_of_trees](https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/885efa39-6f10-4fe2-8536-eec70a493412)
-![tunning_samples_in_leaf](https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/6a900904-88e2-4318-af72-76226a00e8d8)
+<img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/885efa39-6f10-4fe2-8536-eec70a493412" width="380" height="300">
+<img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/6a900904-88e2-4318-af72-76226a00e8d8" width="380" height="300">
