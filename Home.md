@@ -22,7 +22,7 @@ Melhores parâmetros{ Nro de vizinhos = 158 }
 
 Melhores parâmetros {profundidade da arvore = 7, Quantidade de amostras min nas folhas finais = 150}
 
-<img src="(https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/33293e50-9e5b-4eb8-b25a-3d15720c6ca2" width="380" height="300">
+<img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/33293e50-9e5b-4eb8-b25a-3d15720c6ca2" width="380" height="300">
 <img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/0a12ff84-f0a7-4214-8703-f94b71e0b650" width="380" height="300">
 
 
