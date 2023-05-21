@@ -18,7 +18,7 @@ Melhores parâmetros{ Nro de vizinhos = 158 }
 
 ## DECISION TREE 
 
-Melhores parâmetros {Quantidade de amostras min nas folhas finais = }
+Melhores parâmetros {profundidade da arvore= 7, Quantidade de amostras min nas folhas finais = 150}
 
 ## RANDOM FOREST
 
