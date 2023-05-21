@@ -6,7 +6,7 @@ Coordenadas x,y,z
 
 ## LABELS
 
-Beams do Tx e Rx apresentados separadamente para os classificadores
+Beams do Tx e Rx apresentados separadamente para os classificadores, este primeiro exemplo esta realizando a classificação do Tx entre (1,8) beams numa configuração de antena  Rx/Tx [1X8]
 
 ## SUPPORT VECTOR CLASSIFIER - SVC
 
