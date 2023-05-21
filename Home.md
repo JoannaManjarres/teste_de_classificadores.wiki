@@ -18,7 +18,7 @@ Melhores parâmetros{ Nro de vizinhos = 158 }
 
 ## DECISION TREE 
 
-Melhores parâmetros {profundidade da arvore= 7, Quantidade de amostras min nas folhas finais = 150}
+Melhores parâmetros {profundidade da arvore = 7, Quantidade de amostras min nas folhas finais = 150}
 
 ![tunning_deep_of_tree](https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/33293e50-9e5b-4eb8-b25a-3d15720c6ca2)
 ![tunning_samples_for_leaf](https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/0a12ff84-f0a7-4214-8703-f94b71e0b650)
@@ -27,4 +27,7 @@ Melhores parâmetros {profundidade da arvore= 7, Quantidade de amostras min nas 
 
 ## RANDOM FOREST
 
-Melhores parâmetros {Nro de arvores: Quantidade de amostras min nas folhas finais: 50}
+Melhores parâmetros {Nro de arvores = 5, Quantidade de amostras min nas folhas finais: 50}
+
+![tunning_number_of_trees](https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/885efa39-6f10-4fe2-8536-eec70a493412)
+![tunning_samples_in_leaf](https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/6a900904-88e2-4318-af72-76226a00e8d8)
