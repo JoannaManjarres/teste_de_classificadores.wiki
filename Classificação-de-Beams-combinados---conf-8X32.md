@@ -71,6 +71,9 @@ Melhores parâmetros {profundidade da arvore = , Quantidade de amostras min nas 
 
 ## RANDOM FOREST
 
-Melhores parâmetros {Nro de arvores = , Quantidade de amostras min nas folhas finais: }
+Melhores parâmetros {Nro de arvores = 5, Quantidade de amostras min nas folhas finais: 10}
+<img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/43b236e6-da13-4a23-9610-7aa42edd993e" width="380" height="300">
+<img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/fee52430-882d-4433-bb3d-cf2c8899df59" width="380" height="300">
+
 
 
