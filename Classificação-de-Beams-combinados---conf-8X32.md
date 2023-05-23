@@ -113,5 +113,8 @@ Melhores parâmetros {Nro de arvores = 7, Quantidade de amostras min nas folhas 
 ***
 Dataset com conexão NLOS
 
-Melhores parâmetros {Nro de arvores = , Quantidade de amostras min nas folhas finais: }
+Melhores parâmetros {Nro de arvores = 11, Quantidade de amostras min nas folhas finais: 10}
+
+<img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/a2aef99e-34f2-4f41-bc42-1d6a43e8e2fd" width="380" height="300">
+<img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/854790e0-08b7-4f79-8fa5-8589074e9b41" width="380" height="300">
 
