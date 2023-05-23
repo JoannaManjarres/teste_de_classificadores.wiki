@@ -6,10 +6,10 @@ Coordenadas x,y,z
 
 Beams do Tx e Rx combinados apresentados para os classificadores, este exemplo esta realizando a classificação de beam entre (1,256) beams numa configuração de antena  Rx/Tx [8X32]
 
-## **SUPPORT VECTOR CLASSIFIER - SVC**
-
-
 ***
+## **SUPPORT VECTOR CLASSIFIER - SVC**
+***
+
 Dataset: completo
 
 Melhores parâmetros{ Kernel = rbf, taxa de aprendizado = 0.1, c = 1}
@@ -34,10 +34,10 @@ Melhores parâmetros{ Kernel = rbf, taxa de aprendizado = , c = }
 <img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/9fc74ffb-3b8a-4217-9594-11c575f444ee" width="380" height="300">
 
 
-
-## **k-NEARST NEIGHBORS - KNN**
-
 ***
+## **k-NEARST NEIGHBORS - KNN**
+***
+
 Dataset completo
 
 Melhores parâmetros{ Nro de vizinhos = 40 }
@@ -60,10 +60,10 @@ Melhores parâmetros{ Nro de vizinhos = 30}
 
 <img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/c168dae7-1085-4f13-b6b6-9913b603bcc3" width="380" height="300">
 
-## **DECISION TREE **
-
-
 ***
+## **DECISION TREE **
+***
+
 Dataset completo
 
 Melhores parâmetros {profundidade da arvore = , Quantidade de amostras min nas folhas finais = }
@@ -91,8 +91,10 @@ Melhores parâmetros {profundidade da arvore = , Quantidade de amostras min nas 
 <img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/eff9838c-7a94-4387-b017-8abbbcbec20a" width="380" height="300">
 <img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/ce18dfe4-8275-4ef7-a7bb-6e334bfcfdfa" width="380" height="300">
 
-
+***
 ## **RANDOM FOREST**
+***
+
 Dataset completo
 
 Melhores parâmetros {Nro de arvores = 5, Quantidade de amostras min nas folhas finais: 10}
@@ -106,10 +108,10 @@ Dataset com conexão LOS
 Melhores parâmetros {Nro de arvores = 7, Quantidade de amostras min nas folhas finais: 10}
 
 <img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/8929bdfc-2642-4835-a729-e3047b69c0e3" width="380" height="300">
+<img src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/46b9987b-61b9-4715-ac5d-5008076c63b6" width="380" height="300">
 
 ***
-
-
 Dataset com conexão NLOS
 
 Melhores parâmetros {Nro de arvores = , Quantidade de amostras min nas folhas finais: }
+
