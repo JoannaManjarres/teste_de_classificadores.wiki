@@ -17,6 +17,7 @@
 
 
 ***
-<img width="989" alt="Screenshot 2023-06-01 at 08 46 27" src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/04530117-60ee-4521-8645-eb83da59badf">
+
+<img width="896" alt="Screenshot 2023-06-01 at 08 47 33" src="https://github.com/JoannaManjarres/teste_de_classificadores/assets/65310634/6c67ba2f-6239-4f49-9bb1-7b7d221402c1">
 
 
